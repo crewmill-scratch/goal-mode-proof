@@ -13,15 +13,15 @@ version: 1
 tasks:
   - key: read-model
     title: Read the settings through one module
-    role: backend
+    role: platform
     size: M
     acceptance:
       - Every settings read goes through the module.
   - key: settings-page
     title: Show the settings on one page
     role: platform
-    size: XL
-    depends: [read-model, overrides]
+    size: S
+    depends: [read-model]
     acceptance:
       - The page lists every setting with its source.
 ```
