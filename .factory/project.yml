@@ -1,0 +1,18 @@
+# The factory's settings for this repository.
+version: 1
+preset: solo
+product:
+  repo: crewmill-scratch/goal-mode-proof
+  base: main
+  queueChecks:
+    - CI result
+landing:
+  queue:
+    engine: none
+builderSeats:
+  - role: platform
+    slots: 2
+review:
+  policy:
+    default:
+      - g5
